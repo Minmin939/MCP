@@ -1,0 +1,6 @@
+rules:
+  - id: insecure-eval
+    pattern: eval(...)
+    message: Avoid using eval().
+    languages: [python]
+    severity: WARNING
